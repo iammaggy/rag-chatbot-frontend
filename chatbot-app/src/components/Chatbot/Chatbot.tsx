@@ -2,7 +2,7 @@ import React, {
   useState,
   useRef,
   useEffect,
-  KeyboardEvent
+  type KeyboardEvent
 } from "react";
 import "./Chatbot.css";
 import { askChatbot } from "../../services/chatbot-service"
